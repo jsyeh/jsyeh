@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="590" height="443" alt="image" src="https://github.com/user-attachments/assets/3ef77c0c-294f-4730-b12a-3c438341f1b9" />
 
 <!--
 **jsyeh/jsyeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
